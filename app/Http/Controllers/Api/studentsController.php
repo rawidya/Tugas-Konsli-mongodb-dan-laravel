@@ -60,7 +60,7 @@ class studentsController extends Controller
         if(!$student){
             return response()->json([
                 'status' => 'error',
-                'message' => 'ga ketemu waomwoawoaowmaow'
+                'message' => 'Student not found.'
             ], 404);}
         $student->delete();
         

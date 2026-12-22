@@ -22,13 +22,13 @@ class LoginController extends Controller
         if (! $token = auth()->guard('api')->attempt($credentials)) {
             return response()->json([
                 'success' => false,
-                'message' => 'Yahahahaaahaha user atau pw mu salah',
+                'message' => 'Invalid email or password.',
             ], 401);
         }
 
         return response()->json([
             'success' => true,
-            'message' => 'Kok bisa yaaa?',
+            'message' => 'Login successful.',
             'user' => auth()->guard('api')->user(),
             'token' => $token,
         ], 200);
