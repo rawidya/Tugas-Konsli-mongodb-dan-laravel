@@ -2,14 +2,14 @@
 
 REST API untuk mengelola data siswa yang dibangun dengan **Laravel 12**, **MongoDB** (`mongodb/laravel-mongodb`), dan autentikasi **JWT** (`tymon/jwt-auth`). Dibuat sebagai tugas praktikum Konsentrasi Keahlian.
 
-## ✨ Fitur
+## Fitur
 
 - **Autentikasi JWT** — register, login, logout, dan endpoint `GET /api/user` untuk mengambil profil.
 - **CRUD Students** — list, detail, tambah, ubah, dan hapus data siswa (tersimpan di koleksi MongoDB `students`).
 - **Validasi request** — `StoreStudentRequest` dan `UpdateStudentRequest` memvalidasi field `absen`, `name`, `class_id`, `gender` (`L`/`P`), `birthdate`, `address`, dan `nis` (unik).
 - **Endpoint terproteksi** — seluruh route students hanya bisa diakses dengan token Bearer yang valid.
 
-## 🧰 Teknologi
+## Teknologi
 
 - Laravel 12 (PHP 8.2+)
 - MongoDB + `mongodb/laravel-mongodb`
@@ -17,7 +17,7 @@ REST API untuk mengelola data siswa yang dibangun dengan **Laravel 12**, **Mongo
 - Laravel Sanctum
 - Scramble (dokumentasi API)
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Auth | Description |
 |---|---|---|---|
@@ -46,7 +46,7 @@ curl http://localhost:8000/api/students \
   -H "Authorization: Bearer <TOKEN>"
 ```
 
-## 🚀 Cara Menjalankan
+## Cara Menjalankan
 
 ### Prasyarat
 
@@ -83,7 +83,7 @@ Jalankan server:
 php artisan serve
 ```
 
-## 🗂️ Struktur Penting
+## Struktur Penting
 
 ```
 app/
@@ -94,6 +94,6 @@ app/
 routes/api.php                 # Definisi endpoint API
 ```
 
-## 📄 Lisensi
+## Lisensi
 
 Dibuat untuk keperluan pembelajaran.
